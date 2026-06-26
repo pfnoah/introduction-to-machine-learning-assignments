@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Course data and generated submissions
+data/
+Data/
+*.csv
+*.txt
+*.npz
+*.zip
+*.pdf
+*.pb
+*.data-*
+*.index
+final_model/
+premodel/
+*/final_model/
+*/premodel/
+sub_main*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
